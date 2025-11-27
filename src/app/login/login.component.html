@@ -1,0 +1,70 @@
+<body class="login-bg">
+    <form runat="server">
+        <header class="header">
+            <section class="container-fluid">
+                <div class="row">
+                    <div class="col-sm-6">
+                        <a href="Content/VERSION_3.pdf" target="_blank" class="blink">V3</a>
+                    </div>
+                    <div class="col-sm-6"></div>
+                </div>
+            </section>
+        </header>
+        <div class="log-w3">
+            <div class="container-fluid">
+                <div class="row justify-content-center">
+                    <div class="col-lg-12">
+                        <div class="w3layouts-main">
+                            <div class="market-update-block clr-block-2a">
+                                <div class="hover-border">
+                                    <div class="text-center logo">
+                                        <img src="../assets/images/Blood_Bank.png" alt="" />
+                                    </div>
+                                    <h2>Sign In Now</h2>
+                                    <div class="form-group">
+                                        <div class="mb-3">
+                                            <label for="user_name" class="form-label">User Name:</label>
+                                            <input type="text" class="form-control" placeholder="Type User Name"
+                                                id="txt_user_name" [(ngModel)]="req_body.user_Name" name="user_Name" />
+                                        </div>
+                                        <div class="mb-3">
+                                            <label for="password" class="form-label">Password:</label>
+                                            <input type="password" class="form-control" placeholder="***"
+                                                id="txt_password" [(ngModel)]="req_body.password" name="password" />
+                                        </div>
+
+                                        <div class="captcha-container {{ config.cssClass }}">
+                                           
+                                                <label for="password" class="form-label">Enter Captcha:</label>
+                                                <div class="captcha-actions ">
+                                                    <input type="text" [(ngModel)]="captch_input" name="captcha"
+                                                        class="form-control" placeholder="Enter the CAPTCHA" />
+                                                </div>
+                                                <div class="recaptcha-input mt-2">
+                                                <canvas id="captcahCanvas" width="200" height="80"></canvas>
+                                                <a class="cpt-btn" (click)="reloadCaptcha()">&#x21bb;</a>
+                                            </div>
+                                        </div>
+
+                                        <div *ngIf="errorMessage" class="error-message">
+                                            <p>Error: {{ errorMessage }}</p>
+                                        </div>
+
+                                        <button class="btn btn-primary btn-block" (click)="Redirect()">
+                                            Login
+                                        </button>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="footer">
+                <div class="wthree-copyright text-center">
+                    <p>Department of Health and Family Welfare (GOVT. of WB)</p>
+                </div>
+            </div>
+        </div>
+    </form>
+</body>

@@ -1,0 +1,152 @@
+/*---web-fonts---*/
+@import url('https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap');
+/*---web-fonts---*/
+
+html, body { 
+  margin: 0;
+  padding: 0;
+  font-family: "Nunito", serif;
+  font-size: 14px;
+  background: #fff;
+  letter-spacing:1px;
+}
+body {
+  background-image: url(../images/blood_bg.png);
+  background-size: 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  min-height: 90vh;
+  margin-bottom: 30px !important;
+}
+header.navbar.navbar-expand-md.navbar-light.d-print-none { background-color: #127a87; }
+.navbar-brand-image { height: 3rem; }
+.navbar .navbar-brand { padding: 0; }
+.icon_stock { width:20px; }
+.btn-list a { color:#fff; }
+.dropdown-toggle:after {
+  content: "";
+  display: inline-block;
+  vertical-align: .306em;
+  width: .36em;
+  height: .36em;
+  border-bottom: 0;
+  border-left: .3em solid transparent;
+  margin-right: .1em;
+  margin-left: 0.4em;
+  transform: rotate(0);
+}
+ul.dropdown-menu2 { display: none; }
+.navbar-nav.me-auto li.dropdown:hover ul.dropdown-menu, li.dropdown2:hover ul.dropdown-menu2 {
+  display: block;
+  position: absolute;
+  background-color: #d4faff;
+  list-style: none;
+}
+li.dropdown2:hover ul.dropdown-menu2 {
+  left: 100%;
+  top: 0;
+  border-radius: 5px;
+  border: 1px solid #009688;
+}
+label sup {
+  color: red;
+}
+label.form-label {
+  
+  margin-bottom:5px;
+  font-size:13px;
+  text-align: left;
+}
+.select2-container--default .select2-selection--single .select2-selection__arrow,
+.select2-container--default .select2-selection--single .select2-selection__rendered,
+.select2-container .select2-selection--single {
+  height: 35px;
+  border-radius: 3px;
+  border-color: #ccc;
+}
+.footer {
+  background: #304752;
+  padding: 5px;
+  font-size: 13px;
+  position: fixed;
+  width: 100%;
+  bottom: 0;
+  text-align: center;
+  z-index: 9;
+}
+.footer p {
+  color: #fff;
+  letter-spacing: 1px;
+  margin: 0;
+}
+
+
+.table td{text-align: left;}
+
+.table > tbody > tr > td:nth-child(1) > i {
+margin-right: 8px;
+margin-top: 4px;
+}
+
+
+
+.entries {
+margin-top: 0;
+}
+
+.pagination {
+margin-top: 0 !important;
+}
+
+.pagination > li > a {
+  background-color: white;
+  color: #4676d7;
+}
+
+.pagination > li > a:focus,
+.pagination > li > a:hover,
+.pagination > li > span:focus,
+.pagination > li > span:hover {
+  color: #036;
+  background-color: #eee;
+  border-color: #ddd;
+}
+
+.pagination > .active > a {
+  color: white;
+  background-color: #4676d7 !Important;
+  border: solid 1px #4676d7 !Important;
+}
+
+.pagination > .active > a:hover {
+  background-color: #4676d7 !Important;
+  border: solid 1px #4676d7;
+}
+
+.green {
+color: #4CAF50;
+}
+
+.blue {
+color: #008CBA;
+}
+
+.red {
+color: #f44336;
+}
+
+.gray {
+color: #e7e7e7;
+}
+
+.black {
+color: #555555;
+}
+
+.btn-success{background-image: linear-gradient(to right top, #12deb1, #00c5ae, #00aca6, #009399, #127a87); border: none; font-size: 16px;} 
+.btn-success:hover {
+  background-image: linear-gradient(to right top, #11d645, #20d245, #29ce45, #30cb46, #36c746, #27c352, #16bf5d, #00bb66, #00b578, #00ad86, #00a58f, #119d94);
+  border: none;
+}
+
+.thead{background-color: #127a87; color: #fff;}
